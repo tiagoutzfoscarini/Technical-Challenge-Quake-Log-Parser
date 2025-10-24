@@ -1,0 +1,3 @@
+0:00 Kill: 1022 2 22: <world> killed Isgalamido by MOD_TRIGGER_HURT
+0:15 Kill: 3 2 10: Isgalamido killed Dono da Bola by MOD_RAILGUN
+1:00 Kill: 3 2 10: Isgalamido killed Zeh by MOD_RAILGUN
